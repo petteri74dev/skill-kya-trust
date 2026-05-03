@@ -1,12 +1,12 @@
 #!/usr/bin/env bash
 # Install the AsterPay KYA-Trust Skill into ~/.claude/skills/asterpay-kya-trust/
-# Usage: curl -sSL https://raw.githubusercontent.com/AsterPay/skill-kya-trust/main/install.sh | bash
+# Usage: curl -sSL https://raw.githubusercontent.com/petteri74dev/skill-kya-trust/main/install.sh | bash
 
 set -euo pipefail
 
 SKILL_NAME="asterpay-kya-trust"
 SKILL_DIR="${HOME}/.claude/skills/${SKILL_NAME}"
-REPO_URL="${ASTERPAY_KYA_REPO_URL:-https://github.com/AsterPay/skill-kya-trust.git}"
+REPO_URL="${ASTERPAY_KYA_REPO_URL:-https://github.com/petteri74dev/skill-kya-trust.git}"
 
 echo "-> Installing ${SKILL_NAME} skill to ${SKILL_DIR}"
 

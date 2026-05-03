@@ -10,7 +10,7 @@ No signup, no API key, no credit card. Same install pattern as [`agent-marketpla
 ## Install (Claude Code)
 
 ```bash
-curl -sSL https://raw.githubusercontent.com/AsterPay/skill-kya-trust/main/install.sh | bash
+curl -sSL https://raw.githubusercontent.com/petteri74dev/skill-kya-trust/main/install.sh | bash
 ```
 
 Done. Try it:
